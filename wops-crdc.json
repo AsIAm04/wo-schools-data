@@ -1,0 +1,3062 @@
+{
+ "source": "U.S. Department of Education, Office for Civil Rights, Civil Rights Data Collection (CRDC), public-use school files for 2015-16, 2017-18, 2020-21, 2021-22 and 2023-24, civilrightsdata.ed.gov/data. West Orange Public Schools, LEAID 3417610.",
+ "retrieved": "2026-12-05",
+ "years": [
+  "2015_16",
+  "2017_18",
+  "2020_21",
+  "2021_22",
+  "2023_24"
+ ],
+ "group_labels": [
+  "Black or African American",
+  "Hispanic or Latino",
+  "White",
+  "Asian",
+  "Two or more races"
+ ],
+ "notes": {
+  "counts": "Counts add the male, female and (2021-22) nonbinary columns. In 2023-24 OCR withheld every nonbinary column (reserve code -10, suppressed in compliance with Executive Order 14168).",
+  "privacy": "OCR makes small random adjustments to student counts before release (perturbation), so small counts are approximate.",
+  "discipline_2020_21": "2020-21 discipline counts are not shown: instruction was largely remote that year and every West Orange school reported zero.",
+  "not_collected": "Teacher absence and first- and second-year teacher counts were not collected in 2020-21 or 2021-22.",
+  "skips": "Where OCR skipped a discipline item because the school reported no incidents, the count is 0. Where a school reported no gifted and talented or AP program, the value is null.",
+  "grades": "grades_6_8 flags whether the school reported enrolling grades 6, 7 and 8 that year.",
+  "pleasantdale": "CRDC 2015-16 lists Kelly Elementary under its former name, Pleasantdale Elementary (same school ID)."
+ },
+ "state_nj": {
+  "note": "New Jersey public schools in the CRDC, excluding schools that report as special-education-only, alternative or justice facilities. Pooled: each rate is the statewide count divided by the statewide count of students (or teacher FTE) in schools that reported both figures. Calculated by AsIAm from the CRDC public-use files.",
+  "years": {
+   "2015_16": {
+    "schools": 2476,
+    "oos_pct": 4.52,
+    "iss_pct": 3.87,
+    "days_per_100": 14.63,
+    "oos_pct_idea": 9.05,
+    "oos_pct_nonidea": 3.76,
+    "oos_pct_by": {
+     "Black or African American": 12.0,
+     "Hispanic or Latino": 5.37,
+     "White": 2.19,
+     "Asian": 1.18,
+     "Two or more races": 5.06
+    },
+    "teacher_absent_pct": 27.14,
+    "teacher_new_pct": 11.4,
+    "support_per_1000": 6.14,
+    "security_per_1000": null
+   },
+   "2017_18": {
+    "schools": 2460,
+    "oos_pct": 4.02,
+    "iss_pct": 3.25,
+    "days_per_100": 14.58,
+    "oos_pct_idea": 7.32,
+    "oos_pct_nonidea": 3.43,
+    "oos_pct_by": {
+     "Black or African American": 10.96,
+     "Hispanic or Latino": 4.53,
+     "White": 2.11,
+     "Asian": 0.83,
+     "Two or more races": 3.32
+    },
+    "teacher_absent_pct": 29.67,
+    "teacher_new_pct": 10.83,
+    "support_per_1000": 6.01,
+    "security_per_1000": 2.52
+   },
+   "2023_24": {
+    "schools": 2369,
+    "oos_pct": 4.23,
+    "iss_pct": 3.08,
+    "days_per_100": 17.94,
+    "oos_pct_idea": 7.52,
+    "oos_pct_nonidea": 3.64,
+    "oos_pct_by": {
+     "Black or African American": 10.48,
+     "Hispanic or Latino": 4.91,
+     "White": 2.23,
+     "Asian": 0.97,
+     "Two or more races": 4.05
+    },
+    "teacher_absent_pct": 42.41,
+    "teacher_new_pct": 11.35,
+    "support_per_1000": 7.27,
+    "security_per_1000": 3.64
+   },
+   "2021_22": {
+    "schools": 2383,
+    "oos_pct": 3.84,
+    "iss_pct": 2.61,
+    "days_per_100": 16.58,
+    "oos_pct_idea": 6.77,
+    "oos_pct_nonidea": 3.3,
+    "oos_pct_by": {
+     "Black or African American": 9.55,
+     "Hispanic or Latino": 4.35,
+     "White": 2.16,
+     "Asian": 0.8,
+     "Two or more races": 3.75
+    },
+    "teacher_absent_pct": null,
+    "teacher_new_pct": null,
+    "support_per_1000": 6.59,
+    "security_per_1000": 2.89
+   }
+  }
+ },
+ "data": {
+  "050": {
+   "2015_16": {
+    "enr": 2070.0,
+    "enr_by": {
+     "Black or African American": 985.0,
+     "Hispanic or Latino": 553.0,
+     "White": 391.0,
+     "Asian": 121.0,
+     "Two or more races": 16.0
+    },
+    "enr_idea": 344.0,
+    "oos": 209.0,
+    "oos_by": {
+     "Black or African American": 130.0,
+     "Hispanic or Latino": 52.0,
+     "White": 19.0,
+     "Asian": 6.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 58.0,
+    "iss": 80.0,
+    "iss_by": {
+     "Black or African American": 47.0,
+     "Hispanic or Latino": 24.0,
+     "White": 7.0,
+     "Asian": 0.0,
+     "Two or more races": 2.0
+    },
+    "iss_idea": 9.0,
+    "days_missed_oos": 1349.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 194.8,
+    "teacher_absent_fte": 113.0,
+    "teacher_new_fte": 24.0,
+    "counselors_fte": 10.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 1.0,
+    "support_fte": 12.0,
+    "nurses_fte": 2.0,
+    "security_fte": 7.0,
+    "law_enforcement_fte": null,
+    "gt": null,
+    "ap": 347.0,
+    "ap_by": {
+     "Black or African American": 133.0,
+     "Hispanic or Latino": 55.0,
+     "White": 106.0,
+     "Asian": 49.0,
+     "Two or more races": 4.0
+    },
+    "ap_idea": 7.0,
+    "ap_courses": 26.0,
+    "calculus": 82.0,
+    "physics": 248.0,
+    "chemistry": 556.0,
+    "advanced_math": 461.0,
+    "sat_act": 758.0,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2017_18": {
+    "enr": 2076.0,
+    "enr_by": {
+     "Black or African American": 949.0,
+     "Hispanic or Latino": 570.0,
+     "White": 395.0,
+     "Asian": 123.0,
+     "Two or more races": 34.0
+    },
+    "enr_idea": 373.0,
+    "oos": 156.0,
+    "oos_by": {
+     "Black or African American": 94.0,
+     "Hispanic or Latino": 41.0,
+     "White": 16.0,
+     "Asian": 2.0,
+     "Two or more races": 3.0
+    },
+    "oos_idea": 45.0,
+    "iss": 42.0,
+    "iss_by": {
+     "Black or African American": 26.0,
+     "Hispanic or Latino": 13.0,
+     "White": 3.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 12.0,
+    "days_missed_oos": 864.0,
+    "referrals": 29.0,
+    "arrests": 11.0,
+    "expulsions": 0.0,
+    "teacher_fte": 197.5,
+    "teacher_absent_fte": 70.0,
+    "teacher_new_fte": 33.0,
+    "counselors_fte": 12.0,
+    "psychologists_fte": 3.0,
+    "social_workers_fte": 1.8,
+    "support_fte": 16.8,
+    "nurses_fte": 2.0,
+    "security_fte": 7.0,
+    "law_enforcement_fte": 0.0,
+    "gt": null,
+    "ap": 354.0,
+    "ap_by": {
+     "Black or African American": 123.0,
+     "Hispanic or Latino": 81.0,
+     "White": 98.0,
+     "Asian": 46.0,
+     "Two or more races": 3.0
+    },
+    "ap_idea": 9.0,
+    "ap_courses": 23.0,
+    "calculus": 54.0,
+    "physics": 311.0,
+    "chemistry": 506.0,
+    "advanced_math": 564.0,
+    "sat_act": 334.0,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2020_21": {
+    "enr": 2182.0,
+    "enr_by": {
+     "Black or African American": 883.0,
+     "Hispanic or Latino": 694.0,
+     "White": 415.0,
+     "Asian": 97.0,
+     "Two or more races": 83.0
+    },
+    "enr_idea": 409.0,
+    "teacher_fte": 202.4,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 10.0,
+    "psychologists_fte": 4.0,
+    "social_workers_fte": 2.0,
+    "support_fte": 16.0,
+    "nurses_fte": 2.0,
+    "security_fte": 7.0,
+    "law_enforcement_fte": 0.0,
+    "gt": null,
+    "ap": 558.0,
+    "ap_by": {
+     "Black or African American": 151.0,
+     "Hispanic or Latino": 116.0,
+     "White": 177.0,
+     "Asian": 97.0,
+     "Two or more races": 17.0
+    },
+    "ap_idea": 7.0,
+    "ap_courses": 25.0,
+    "calculus": 79.0,
+    "physics": 384.0,
+    "chemistry": 515.0,
+    "advanced_math": 604.0,
+    "sat_act": 344.0,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2021_22": {
+    "enr": 2134.0,
+    "enr_by": {
+     "Black or African American": 838.0,
+     "Hispanic or Latino": 720.0,
+     "White": 367.0,
+     "Asian": 98.0,
+     "Two or more races": 100.0
+    },
+    "enr_idea": 408.0,
+    "oos": 141.0,
+    "oos_by": {
+     "Black or African American": 79.0,
+     "Hispanic or Latino": 38.0,
+     "White": 14.0,
+     "Asian": 2.0,
+     "Two or more races": 8.0
+    },
+    "oos_idea": 57.0,
+    "iss": 143.0,
+    "iss_by": {
+     "Black or African American": 79.0,
+     "Hispanic or Latino": 37.0,
+     "White": 14.0,
+     "Asian": 2.0,
+     "Two or more races": 10.0
+    },
+    "iss_idea": 55.0,
+    "days_missed_oos": 1009.0,
+    "referrals": 33.0,
+    "arrests": 4.0,
+    "expulsions": 0.0,
+    "teacher_fte": 192.9,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 10.0,
+    "psychologists_fte": 4.0,
+    "social_workers_fte": 2.0,
+    "support_fte": 16.0,
+    "nurses_fte": 3.0,
+    "security_fte": 8.0,
+    "law_enforcement_fte": 1.0,
+    "gt": null,
+    "ap": 560.0,
+    "ap_by": {
+     "Black or African American": 145.0,
+     "Hispanic or Latino": 110.0,
+     "White": 167.0,
+     "Asian": 87.0,
+     "Two or more races": 51.0
+    },
+    "ap_idea": 13.0,
+    "ap_courses": 24.0,
+    "calculus": 72.0,
+    "physics": 325.0,
+    "chemistry": 521.0,
+    "advanced_math": 604.0,
+    "sat_act": 660.0,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2023_24": {
+    "enr": 2195.0,
+    "enr_by": {
+     "Black or African American": 804.0,
+     "Hispanic or Latino": 839.0,
+     "White": 349.0,
+     "Asian": 91.0,
+     "Two or more races": 107.0
+    },
+    "enr_idea": 393.0,
+    "oos": 254.0,
+    "oos_by": {
+     "Black or African American": 149.0,
+     "Hispanic or Latino": 80.0,
+     "White": 22.0,
+     "Asian": 0,
+     "Two or more races": 3.0
+    },
+    "oos_idea": 77.0,
+    "iss": 240.0,
+    "iss_by": {
+     "Black or African American": 141.0,
+     "Hispanic or Latino": 77.0,
+     "White": 19.0,
+     "Asian": 0,
+     "Two or more races": 3.0
+    },
+    "iss_idea": 61.0,
+    "days_missed_oos": 1124.0,
+    "referrals": 5.0,
+    "arrests": 1.0,
+    "expulsions": 2.0,
+    "teacher_fte": 191.1,
+    "teacher_absent_fte": 61.0,
+    "teacher_new_fte": 2.0,
+    "counselors_fte": 12.0,
+    "psychologists_fte": 4.0,
+    "social_workers_fte": 2.0,
+    "support_fte": 18.0,
+    "nurses_fte": 3.0,
+    "security_fte": 8.0,
+    "law_enforcement_fte": 1.0,
+    "gt": null,
+    "ap": 384.0,
+    "ap_by": {
+     "Black or African American": 102.0,
+     "Hispanic or Latino": 105.0,
+     "White": 112.0,
+     "Asian": 36.0,
+     "Two or more races": 27.0
+    },
+    "ap_idea": 7.0,
+    "ap_courses": 20.0,
+    "calculus": 95.0,
+    "physics": 319.0,
+    "chemistry": 557.0,
+    "advanced_math": 407.0,
+    "sat_act": 424.0,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "070": {
+   "2015_16": {
+    "enr": 515.0,
+    "enr_by": {
+     "Black or African American": 205.0,
+     "Hispanic or Latino": 154.0,
+     "White": 112.0,
+     "Asian": 37.0,
+     "Two or more races": 7.0
+    },
+    "enr_idea": 92.0,
+    "oos": 23.0,
+    "oos_by": {
+     "Black or African American": 12.0,
+     "Hispanic or Latino": 7.0,
+     "White": 2.0,
+     "Asian": 0.0,
+     "Two or more races": 2.0
+    },
+    "oos_idea": 6.0,
+    "iss": 17.0,
+    "iss_by": {
+     "Black or African American": 9.0,
+     "Hispanic or Latino": 4.0,
+     "White": 0.0,
+     "Asian": 4.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 2.0,
+    "days_missed_oos": 50.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 56.2,
+    "teacher_absent_fte": 34.0,
+    "teacher_new_fte": 9.0,
+    "counselors_fte": 2.0,
+    "psychologists_fte": 0.1,
+    "social_workers_fte": 1.0,
+    "support_fte": 3.1,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": null,
+    "gt": 29.0,
+    "gt_by": {
+     "Black or African American": 7.0,
+     "Hispanic or Latino": 0.0,
+     "White": 13.0,
+     "Asian": 7.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 2.0,
+    "ap": null,
+    "grades_6_8": [
+     1,
+     0,
+     0
+    ]
+   },
+   "2017_18": {
+    "enr": 482.0,
+    "enr_by": {
+     "Black or African American": 170.0,
+     "Hispanic or Latino": 165.0,
+     "White": 102.0,
+     "Asian": 19.0,
+     "Two or more races": 24.0
+    },
+    "enr_idea": 78.0,
+    "oos": 20.0,
+    "oos_by": {
+     "Black or African American": 12.0,
+     "Hispanic or Latino": 6.0,
+     "White": 1.0,
+     "Asian": 0.0,
+     "Two or more races": 1.0
+    },
+    "oos_idea": 8.0,
+    "iss": 13.0,
+    "iss_by": {
+     "Black or African American": 8.0,
+     "Hispanic or Latino": 3.0,
+     "White": 2.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 5.0,
+    "days_missed_oos": 35.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 49.7,
+    "teacher_absent_fte": 18.0,
+    "teacher_new_fte": 6.0,
+    "counselors_fte": 2.0,
+    "psychologists_fte": 0.2,
+    "social_workers_fte": 1.0,
+    "support_fte": 3.2,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 38.0,
+    "gt_by": {
+     "Black or African American": 8.0,
+     "Hispanic or Latino": 2.0,
+     "White": 16.0,
+     "Asian": 8.0,
+     "Two or more races": 4.0
+    },
+    "gt_idea": 1.0,
+    "ap": null,
+    "grades_6_8": [
+     1,
+     0,
+     0
+    ]
+   },
+   "2020_21": {
+    "enr": 552.0,
+    "enr_by": {
+     "Black or African American": 203.0,
+     "Hispanic or Latino": 203.0,
+     "White": 89.0,
+     "Asian": 29.0,
+     "Two or more races": 28.0
+    },
+    "enr_idea": 87.0,
+    "teacher_fte": 55.1,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 2.0,
+    "psychologists_fte": 0.2,
+    "social_workers_fte": 0.7,
+    "support_fte": 2.9,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 32.0,
+    "gt_by": {
+     "Black or African American": 5.0,
+     "Hispanic or Latino": 6.0,
+     "White": 16.0,
+     "Asian": 3.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 3.0,
+    "ap": null,
+    "grades_6_8": [
+     1,
+     0,
+     0
+    ]
+   },
+   "2021_22": {
+    "enr": 442.0,
+    "enr_by": {
+     "Black or African American": 178.0,
+     "Hispanic or Latino": 127.0,
+     "White": 76.0,
+     "Asian": 23.0,
+     "Two or more races": 34.0
+    },
+    "enr_idea": 92.0,
+    "oos": 19.0,
+    "oos_by": {
+     "Black or African American": 9.0,
+     "Hispanic or Latino": 8.0,
+     "White": 1.0,
+     "Asian": 1.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 8.0,
+    "iss": 11.0,
+    "iss_by": {
+     "Black or African American": 5.0,
+     "Hispanic or Latino": 4.0,
+     "White": 1.0,
+     "Asian": 1.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 5.0,
+    "days_missed_oos": 53.0,
+    "referrals": 3.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 53.05,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 2.0,
+    "psychologists_fte": 0.2,
+    "social_workers_fte": 0.7,
+    "support_fte": 2.9,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": null,
+    "ap": null,
+    "grades_6_8": [
+     1,
+     0,
+     0
+    ]
+   },
+   "2023_24": {
+    "enr": 483.0,
+    "enr_by": {
+     "Black or African American": 182.0,
+     "Hispanic or Latino": 175.0,
+     "White": 72.0,
+     "Asian": 16.0,
+     "Two or more races": 37.0
+    },
+    "enr_idea": 85.0,
+    "oos": 30.0,
+    "oos_by": {
+     "Black or African American": 18.0,
+     "Hispanic or Latino": 8.0,
+     "White": 3.0,
+     "Asian": 0,
+     "Two or more races": 1.0
+    },
+    "oos_idea": 7.0,
+    "iss": 27.0,
+    "iss_by": {
+     "Black or African American": 18.0,
+     "Hispanic or Latino": 5.0,
+     "White": 2.0,
+     "Asian": 1.0,
+     "Two or more races": 1.0
+    },
+    "iss_idea": 7.0,
+    "days_missed_oos": 69.0,
+    "referrals": 0,
+    "arrests": 0,
+    "expulsions": 0,
+    "teacher_fte": 52.0,
+    "teacher_absent_fte": 13.0,
+    "teacher_new_fte": 3.0,
+    "counselors_fte": 2.0,
+    "psychologists_fte": 0.4,
+    "social_workers_fte": 0.7,
+    "support_fte": 3.1,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 45.0,
+    "gt_by": {
+     "Black or African American": 6.0,
+     "Hispanic or Latino": 12.0,
+     "White": 16.0,
+     "Asian": 5.0,
+     "Two or more races": 5.0
+    },
+    "gt_idea": 0,
+    "ap": null,
+    "grades_6_8": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  "090": {
+   "2015_16": {
+    "enr": 540.0,
+    "enr_by": {
+     "Black or African American": 232.0,
+     "Hispanic or Latino": 145.0,
+     "White": 130.0,
+     "Asian": 25.0,
+     "Two or more races": 8.0
+    },
+    "enr_idea": 110.0,
+    "oos": 36.0,
+    "oos_by": {
+     "Black or African American": 18.0,
+     "Hispanic or Latino": 8.0,
+     "White": 6.0,
+     "Asian": 0.0,
+     "Two or more races": 4.0
+    },
+    "oos_idea": 8.0,
+    "iss": 25.0,
+    "iss_by": {
+     "Black or African American": 15.0,
+     "Hispanic or Latino": 6.0,
+     "White": 4.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 6.0,
+    "days_missed_oos": 143.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 55.7,
+    "teacher_absent_fte": 36.0,
+    "teacher_new_fte": 11.0,
+    "counselors_fte": 2.0,
+    "psychologists_fte": 1.5,
+    "social_workers_fte": 0.8,
+    "support_fte": 4.3,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": null,
+    "gt": 15.0,
+    "gt_by": {
+     "Black or African American": 4.0,
+     "Hispanic or Latino": 2.0,
+     "White": 7.0,
+     "Asian": 2.0,
+     "Two or more races": 0.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     1,
+     1,
+     1
+    ]
+   },
+   "2017_18": {
+    "enr": 535.0,
+    "enr_by": {
+     "Black or African American": 192.0,
+     "Hispanic or Latino": 147.0,
+     "White": 127.0,
+     "Asian": 37.0,
+     "Two or more races": 32.0
+    },
+    "enr_idea": 106.0,
+    "oos": 16.0,
+    "oos_by": {
+     "Black or African American": 8.0,
+     "Hispanic or Latino": 6.0,
+     "White": 2.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 3.0,
+    "iss": 26.0,
+    "iss_by": {
+     "Black or African American": 12.0,
+     "Hispanic or Latino": 9.0,
+     "White": 3.0,
+     "Asian": 0.0,
+     "Two or more races": 2.0
+    },
+    "iss_idea": 9.0,
+    "days_missed_oos": 75.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 58.2,
+    "teacher_absent_fte": 23.0,
+    "teacher_new_fte": 10.0,
+    "counselors_fte": 3.5,
+    "psychologists_fte": 1.4,
+    "social_workers_fte": 0.8,
+    "support_fte": 5.7,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 25.0,
+    "gt_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 3.0,
+     "White": 14.0,
+     "Asian": 2.0,
+     "Two or more races": 5.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     1,
+     1
+    ]
+   },
+   "2020_21": {
+    "enr": 475.0,
+    "enr_by": {
+     "Black or African American": 171.0,
+     "Hispanic or Latino": 170.0,
+     "White": 96.0,
+     "Asian": 12.0,
+     "Two or more races": 25.0
+    },
+    "enr_idea": 112.0,
+    "teacher_fte": 57.7,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.8,
+    "social_workers_fte": 0.8,
+    "support_fte": 2.6,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 10.0,
+    "gt_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 1.0,
+     "White": 4.0,
+     "Asian": 2.0,
+     "Two or more races": 1.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     1,
+     1,
+     1
+    ]
+   },
+   "2021_22": {
+    "enr": 521.0,
+    "enr_by": {
+     "Black or African American": 173.0,
+     "Hispanic or Latino": 205.0,
+     "White": 100.0,
+     "Asian": 16.0,
+     "Two or more races": 27.0
+    },
+    "enr_idea": 122.0,
+    "oos": 39.0,
+    "oos_by": {
+     "Black or African American": 18.0,
+     "Hispanic or Latino": 17.0,
+     "White": 2.0,
+     "Asian": 0.0,
+     "Two or more races": 2.0
+    },
+    "oos_idea": 18.0,
+    "iss": 53.0,
+    "iss_by": {
+     "Black or African American": 30.0,
+     "Hispanic or Latino": 16.0,
+     "White": 2.0,
+     "Asian": 1.0,
+     "Two or more races": 4.0
+    },
+    "iss_idea": 21.0,
+    "days_missed_oos": 196.0,
+    "referrals": 1.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 62.2,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.8,
+    "social_workers_fte": 1.6,
+    "support_fte": 3.4,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": null,
+    "ap": null,
+    "grades_6_8": [
+     1,
+     1,
+     1
+    ]
+   },
+   "2023_24": {
+    "enr": 443.0,
+    "enr_by": {
+     "Black or African American": 158.0,
+     "Hispanic or Latino": 146.0,
+     "White": 93.0,
+     "Asian": 12.0,
+     "Two or more races": 32.0
+    },
+    "enr_idea": 107.0,
+    "oos": 46.0,
+    "oos_by": {
+     "Black or African American": 23.0,
+     "Hispanic or Latino": 18.0,
+     "White": 2.0,
+     "Asian": 1.0,
+     "Two or more races": 2.0
+    },
+    "oos_idea": 24.0,
+    "iss": 24.0,
+    "iss_by": {
+     "Black or African American": 8.0,
+     "Hispanic or Latino": 12.0,
+     "White": 0,
+     "Asian": 3.0,
+     "Two or more races": 1.0
+    },
+    "iss_idea": 4.0,
+    "days_missed_oos": 153.0,
+    "referrals": 0,
+    "arrests": 0,
+    "expulsions": 0,
+    "teacher_fte": 56.7,
+    "teacher_absent_fte": 7.0,
+    "teacher_new_fte": 0.0,
+    "counselors_fte": 2.5,
+    "psychologists_fte": 0.8,
+    "social_workers_fte": 1.6,
+    "support_fte": 4.9,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": null,
+    "ap": null,
+    "grades_6_8": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "120": {
+   "2015_16": {
+    "enr": 521.0,
+    "enr_by": {
+     "Black or African American": 160.0,
+     "Hispanic or Latino": 115.0,
+     "White": 187.0,
+     "Asian": 22.0,
+     "Two or more races": 37.0
+    },
+    "enr_idea": 98.0,
+    "oos": 16.0,
+    "oos_by": {
+     "Black or African American": 6.0,
+     "Hispanic or Latino": 4.0,
+     "White": 6.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 10.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 22.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 50.8,
+    "teacher_absent_fte": 30.0,
+    "teacher_new_fte": 10.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 1.0,
+    "support_fte": 3.0,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": null,
+    "gt": 13.0,
+    "gt_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 4.0,
+     "White": 7.0,
+     "Asian": 0.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2017_18": {
+    "enr": 467.0,
+    "enr_by": {
+     "Black or African American": 146.0,
+     "Hispanic or Latino": 92.0,
+     "White": 177.0,
+     "Asian": 16.0,
+     "Two or more races": 35.0
+    },
+    "enr_idea": 54.0,
+    "oos": 9.0,
+    "oos_by": {
+     "Black or African American": 3.0,
+     "Hispanic or Latino": 2.0,
+     "White": 2.0,
+     "Asian": 0.0,
+     "Two or more races": 2.0
+    },
+    "oos_idea": 0.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 22.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 47.7,
+    "teacher_absent_fte": 31.0,
+    "teacher_new_fte": 5.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.2,
+    "social_workers_fte": 0.8,
+    "support_fte": 2.0,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 6.0,
+    "gt_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 0.0,
+     "White": 4.0,
+     "Asian": 1.0,
+     "Two or more races": 0.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2020_21": {
+    "enr": 443.0,
+    "enr_by": {
+     "Black or African American": 120.0,
+     "Hispanic or Latino": 94.0,
+     "White": 168.0,
+     "Asian": 11.0,
+     "Two or more races": 49.0
+    },
+    "enr_idea": 57.0,
+    "teacher_fte": 44.1,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.2,
+    "support_fte": 2.2,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 25.0,
+    "gt_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 0.0,
+     "White": 20.0,
+     "Asian": 0.0,
+     "Two or more races": 3.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2021_22": {
+    "enr": 448.0,
+    "enr_by": {
+     "Black or African American": 115.0,
+     "Hispanic or Latino": 108.0,
+     "White": 166.0,
+     "Asian": 11.0,
+     "Two or more races": 47.0
+    },
+    "enr_idea": 55.0,
+    "oos": 2.0,
+    "oos_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 1.0
+    },
+    "oos_idea": 1.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 6.0,
+    "referrals": 1.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 46.6,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.2,
+    "support_fte": 2.2,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 15.0,
+    "gt_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 0.0,
+     "White": 11.0,
+     "Asian": 1.0,
+     "Two or more races": 1.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2023_24": {
+    "enr": 479.0,
+    "enr_by": {
+     "Black or African American": 122.0,
+     "Hispanic or Latino": 124.0,
+     "White": 173.0,
+     "Asian": 10.0,
+     "Two or more races": 50.0
+    },
+    "enr_idea": 72.0,
+    "oos": 0,
+    "oos_by": {
+     "Black or African American": 0,
+     "Hispanic or Latino": 0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "oos_idea": 0,
+    "iss": 0,
+    "iss_by": {
+     "Black or African American": 0,
+     "Hispanic or Latino": 0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "iss_idea": 0,
+    "days_missed_oos": 0,
+    "referrals": 0,
+    "arrests": 0,
+    "expulsions": 0,
+    "teacher_fte": 39.5,
+    "teacher_absent_fte": 5.0,
+    "teacher_new_fte": 10.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.2,
+    "support_fte": 2.2,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": null,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "130": {
+   "2015_16": {
+    "enr": 365.0,
+    "enr_by": {
+     "Black or African American": 127.0,
+     "Hispanic or Latino": 175.0,
+     "White": 37.0,
+     "Asian": 10.0,
+     "Two or more races": 16.0
+    },
+    "enr_idea": 23.0,
+    "oos": 4.0,
+    "oos_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 2.0,
+     "White": 2.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 2.0,
+    "iss_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 6.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 33.0,
+    "teacher_absent_fte": 31.0,
+    "teacher_new_fte": 4.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.6,
+    "social_workers_fte": 0.2,
+    "support_fte": 1.8,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": null,
+    "gt": 10.0,
+    "gt_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 4.0,
+     "White": 4.0,
+     "Asian": 0.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2017_18": {
+    "enr": 332.0,
+    "enr_by": {
+     "Black or African American": 109.0,
+     "Hispanic or Latino": 162.0,
+     "White": 30.0,
+     "Asian": 6.0,
+     "Two or more races": 22.0
+    },
+    "enr_idea": 21.0,
+    "oos": 14.0,
+    "oos_by": {
+     "Black or African American": 8.0,
+     "Hispanic or Latino": 2.0,
+     "White": 4.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 3.0,
+    "iss_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 0.0,
+     "White": 1.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 19.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 33.3,
+    "teacher_absent_fte": 27.0,
+    "teacher_new_fte": 2.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.6,
+    "social_workers_fte": 0.2,
+    "support_fte": 1.8,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 3.0,
+    "gt_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 2.0,
+     "Asian": 0.0,
+     "Two or more races": 1.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2020_21": {
+    "enr": 320.0,
+    "enr_by": {
+     "Black or African American": 99.0,
+     "Hispanic or Latino": 159.0,
+     "White": 30.0,
+     "Asian": 2.0,
+     "Two or more races": 28.0
+    },
+    "enr_idea": 28.0,
+    "teacher_fte": 32.8,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.4,
+    "social_workers_fte": 0.0,
+    "support_fte": 1.4,
+    "nurses_fte": 0.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 5.0,
+    "gt_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 3.0,
+     "Asian": 0.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2021_22": {
+    "enr": 318.0,
+    "enr_by": {
+     "Black or African American": 105.0,
+     "Hispanic or Latino": 157.0,
+     "White": 28.0,
+     "Asian": null,
+     "Two or more races": 27.0
+    },
+    "enr_idea": 25.0,
+    "oos": 0.0,
+    "oos_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 0.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 37.3,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.6,
+    "social_workers_fte": 0.2,
+    "support_fte": 1.8,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 9.0,
+    "gt_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 5.0,
+     "Asian": 0.0,
+     "Two or more races": 4.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2023_24": {
+    "enr": 326.0,
+    "enr_by": {
+     "Black or African American": 95.0,
+     "Hispanic or Latino": 163.0,
+     "White": 39.0,
+     "Asian": 2.0,
+     "Two or more races": 26.0
+    },
+    "enr_idea": 28.0,
+    "oos": 1.0,
+    "oos_by": {
+     "Black or African American": 0,
+     "Hispanic or Latino": 1.0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "oos_idea": 1.0,
+    "iss": 1.0,
+    "iss_by": {
+     "Black or African American": 0,
+     "Hispanic or Latino": 1.0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "iss_idea": 1.0,
+    "days_missed_oos": 1.0,
+    "referrals": 0,
+    "arrests": 0,
+    "expulsions": 0,
+    "teacher_fte": 32.5,
+    "teacher_absent_fte": 4.0,
+    "teacher_new_fte": 1.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.4,
+    "social_workers_fte": 0.2,
+    "support_fte": 1.6,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 8.0,
+    "gt_by": {
+     "Black or African American": 0,
+     "Hispanic or Latino": 2.0,
+     "White": 5.0,
+     "Asian": 0,
+     "Two or more races": 1.0
+    },
+    "gt_idea": 1.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "135": {
+   "2015_16": {
+    "enr": 499.0,
+    "enr_by": {
+     "Black or African American": 205.0,
+     "Hispanic or Latino": 148.0,
+     "White": 94.0,
+     "Asian": 43.0,
+     "Two or more races": 7.0
+    },
+    "enr_idea": 77.0,
+    "oos": 25.0,
+    "oos_by": {
+     "Black or African American": 13.0,
+     "Hispanic or Latino": 6.0,
+     "White": 6.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 6.0,
+    "iss": 43.0,
+    "iss_by": {
+     "Black or African American": 18.0,
+     "Hispanic or Latino": 15.0,
+     "White": 6.0,
+     "Asian": 2.0,
+     "Two or more races": 2.0
+    },
+    "iss_idea": 14.0,
+    "days_missed_oos": 88.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 53.45,
+    "teacher_absent_fte": 46.0,
+    "teacher_new_fte": 5.0,
+    "counselors_fte": 2.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 1.2,
+    "support_fte": 4.2,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": null,
+    "gt": 20.0,
+    "gt_by": {
+     "Black or African American": 4.0,
+     "Hispanic or Latino": 2.0,
+     "White": 10.0,
+     "Asian": 4.0,
+     "Two or more races": 0.0
+    },
+    "gt_idea": 2.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     1,
+     1
+    ]
+   },
+   "2017_18": {
+    "enr": 511.0,
+    "enr_by": {
+     "Black or African American": 216.0,
+     "Hispanic or Latino": 147.0,
+     "White": 83.0,
+     "Asian": 22.0,
+     "Two or more races": 40.0
+    },
+    "enr_idea": 86.0,
+    "oos": 25.0,
+    "oos_by": {
+     "Black or African American": 14.0,
+     "Hispanic or Latino": 5.0,
+     "White": 2.0,
+     "Asian": 1.0,
+     "Two or more races": 3.0
+    },
+    "oos_idea": 5.0,
+    "iss": 89.0,
+    "iss_by": {
+     "Black or African American": 65.0,
+     "Hispanic or Latino": 10.0,
+     "White": 3.0,
+     "Asian": 2.0,
+     "Two or more races": 9.0
+    },
+    "iss_idea": 18.0,
+    "days_missed_oos": 91.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 51.7,
+    "teacher_absent_fte": 21.0,
+    "teacher_new_fte": 10.0,
+    "counselors_fte": 2.5,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.6,
+    "support_fte": 4.1,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 22.0,
+    "gt_by": {
+     "Black or African American": 6.0,
+     "Hispanic or Latino": 4.0,
+     "White": 8.0,
+     "Asian": 2.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     1,
+     1
+    ]
+   },
+   "2020_21": {
+    "enr": 559.0,
+    "enr_by": {
+     "Black or African American": 194.0,
+     "Hispanic or Latino": 196.0,
+     "White": 102.0,
+     "Asian": 32.0,
+     "Two or more races": 32.0
+    },
+    "enr_idea": 87.0,
+    "teacher_fte": 51.6,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 2.0,
+    "psychologists_fte": 0.6,
+    "social_workers_fte": 0.8,
+    "support_fte": 3.4,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 14.0,
+    "gt_by": {
+     "Black or African American": 4.0,
+     "Hispanic or Latino": 3.0,
+     "White": 5.0,
+     "Asian": 1.0,
+     "Two or more races": 1.0
+    },
+    "gt_idea": 1.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     1,
+     1
+    ]
+   },
+   "2021_22": {
+    "enr": 567.0,
+    "enr_by": {
+     "Black or African American": 198.0,
+     "Hispanic or Latino": 223.0,
+     "White": 94.0,
+     "Asian": 27.0,
+     "Two or more races": 24.0
+    },
+    "enr_idea": 90.0,
+    "oos": 42.0,
+    "oos_by": {
+     "Black or African American": 19.0,
+     "Hispanic or Latino": 16.0,
+     "White": 6.0,
+     "Asian": 1.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 11.0,
+    "iss": 80.0,
+    "iss_by": {
+     "Black or African American": 44.0,
+     "Hispanic or Latino": 21.0,
+     "White": 13.0,
+     "Asian": 0.0,
+     "Two or more races": 2.0
+    },
+    "iss_idea": 19.0,
+    "days_missed_oos": 255.0,
+    "referrals": 10.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 59.25,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 2.0,
+    "psychologists_fte": 1.2,
+    "social_workers_fte": 0.8,
+    "support_fte": 4.0,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": null,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     1,
+     1
+    ]
+   },
+   "2023_24": {
+    "enr": 543.0,
+    "enr_by": {
+     "Black or African American": 224.0,
+     "Hispanic or Latino": 189.0,
+     "White": 71.0,
+     "Asian": 20.0,
+     "Two or more races": 33.0
+    },
+    "enr_idea": 108.0,
+    "oos": 70.0,
+    "oos_by": {
+     "Black or African American": 42.0,
+     "Hispanic or Latino": 19.0,
+     "White": 9.0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "oos_idea": 27.0,
+    "iss": 24.0,
+    "iss_by": {
+     "Black or African American": 15.0,
+     "Hispanic or Latino": 6.0,
+     "White": 2.0,
+     "Asian": 0,
+     "Two or more races": 1.0
+    },
+    "iss_idea": 8.0,
+    "days_missed_oos": 216.0,
+    "referrals": 0,
+    "arrests": 0,
+    "expulsions": 0,
+    "teacher_fte": 56.5,
+    "teacher_absent_fte": 20.0,
+    "teacher_new_fte": 3.0,
+    "counselors_fte": 2.5,
+    "psychologists_fte": 0.6,
+    "social_workers_fte": 0.8,
+    "support_fte": 3.9,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": null,
+    "ap": null,
+    "grades_6_8": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "140": {
+   "2015_16": {
+    "enr": 380.0,
+    "enr_by": {
+     "Black or African American": 121.0,
+     "Hispanic or Latino": 103.0,
+     "White": 91.0,
+     "Asian": 40.0,
+     "Two or more races": 19.0
+    },
+    "enr_idea": 35.0,
+    "oos": 13.0,
+    "oos_by": {
+     "Black or African American": 11.0,
+     "Hispanic or Latino": 0.0,
+     "White": 2.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 11.0,
+    "iss_by": {
+     "Black or African American": 7.0,
+     "Hispanic or Latino": 0.0,
+     "White": 4.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 19.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 32.4,
+    "teacher_absent_fte": 23.0,
+    "teacher_new_fte": 5.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.4,
+    "support_fte": 2.4,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": null,
+    "gt": 21.0,
+    "gt_by": {
+     "Black or African American": 4.0,
+     "Hispanic or Latino": 4.0,
+     "White": 7.0,
+     "Asian": 4.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2017_18": {
+    "enr": 364.0,
+    "enr_by": {
+     "Black or African American": 127.0,
+     "Hispanic or Latino": 105.0,
+     "White": 78.0,
+     "Asian": 34.0,
+     "Two or more races": 19.0
+    },
+    "enr_idea": 35.0,
+    "oos": 6.0,
+    "oos_by": {
+     "Black or African American": 3.0,
+     "Hispanic or Latino": 1.0,
+     "White": 2.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 6.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 35.1,
+    "teacher_absent_fte": 27.0,
+    "teacher_new_fte": 1.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.4,
+    "support_fte": 2.4,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 1.0,
+    "gt_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 1.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2020_21": {
+    "enr": 341.0,
+    "enr_by": {
+     "Black or African American": 122.0,
+     "Hispanic or Latino": 110.0,
+     "White": 52.0,
+     "Asian": 31.0,
+     "Two or more races": 23.0
+    },
+    "enr_idea": 28.0,
+    "teacher_fte": 36.5,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.2,
+    "support_fte": 2.2,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 13.0,
+    "gt_by": {
+     "Black or African American": 3.0,
+     "Hispanic or Latino": 1.0,
+     "White": 5.0,
+     "Asian": 1.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 1.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2021_22": {
+    "enr": 346.0,
+    "enr_by": {
+     "Black or African American": 109.0,
+     "Hispanic or Latino": 121.0,
+     "White": 59.0,
+     "Asian": 29.0,
+     "Two or more races": 26.0
+    },
+    "enr_idea": 26.0,
+    "oos": 0.0,
+    "oos_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 0.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 39.3,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.2,
+    "social_workers_fte": 0.2,
+    "support_fte": 2.4,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 19.0,
+    "gt_by": {
+     "Black or African American": 4.0,
+     "Hispanic or Latino": 1.0,
+     "White": 10.0,
+     "Asian": 1.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2023_24": {
+    "enr": 355.0,
+    "enr_by": {
+     "Black or African American": 117.0,
+     "Hispanic or Latino": 126.0,
+     "White": 57.0,
+     "Asian": 31.0,
+     "Two or more races": 23.0
+    },
+    "enr_idea": 49.0,
+    "oos": 2.0,
+    "oos_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "oos_idea": 2.0,
+    "iss": 0,
+    "iss_by": {
+     "Black or African American": 0,
+     "Hispanic or Latino": 0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "iss_idea": 0,
+    "days_missed_oos": 2.0,
+    "referrals": 0,
+    "arrests": 0,
+    "expulsions": 0,
+    "teacher_fte": 33.2,
+    "teacher_absent_fte": 7.0,
+    "teacher_new_fte": 4.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.8,
+    "social_workers_fte": 0.2,
+    "support_fte": 2.0,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 9.0,
+    "gt_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 0,
+     "White": 4.0,
+     "Asian": 0,
+     "Two or more races": 4.0
+    },
+    "gt_idea": 0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "150": {
+   "2015_16": {
+    "enr": 424.0,
+    "enr_by": {
+     "Black or African American": 136.0,
+     "Hispanic or Latino": 157.0,
+     "White": 79.0,
+     "Asian": 22.0,
+     "Two or more races": 28.0
+    },
+    "enr_idea": 131.0,
+    "oos": 8.0,
+    "oos_by": {
+     "Black or African American": 4.0,
+     "Hispanic or Latino": 0.0,
+     "White": 2.0,
+     "Asian": 2.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 6.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 53.4,
+    "teacher_absent_fte": 41.0,
+    "teacher_new_fte": 9.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 2.0,
+    "social_workers_fte": 1.0,
+    "support_fte": 4.0,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": null,
+    "gt": 6.0,
+    "gt_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 2.0,
+     "White": 4.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2017_18": {
+    "enr": 447.0,
+    "enr_by": {
+     "Black or African American": 167.0,
+     "Hispanic or Latino": 128.0,
+     "White": 71.0,
+     "Asian": 21.0,
+     "Two or more races": 58.0
+    },
+    "enr_idea": 141.0,
+    "oos": 18.0,
+    "oos_by": {
+     "Black or African American": 11.0,
+     "Hispanic or Latino": 1.0,
+     "White": 3.0,
+     "Asian": 0.0,
+     "Two or more races": 3.0
+    },
+    "oos_idea": 4.0,
+    "iss": 3.0,
+    "iss_by": {
+     "Black or African American": 3.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 1.0,
+    "days_missed_oos": 50.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 48.55,
+    "teacher_absent_fte": 38.0,
+    "teacher_new_fte": 9.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 2.0,
+    "social_workers_fte": 1.0,
+    "support_fte": 4.0,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 6.0,
+    "gt_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 1.0,
+     "White": 2.0,
+     "Asian": 2.0,
+     "Two or more races": 0.0
+    },
+    "gt_idea": 1.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2020_21": {
+    "enr": 458.0,
+    "enr_by": {
+     "Black or African American": 175.0,
+     "Hispanic or Latino": 172.0,
+     "White": 59.0,
+     "Asian": 21.0,
+     "Two or more races": 28.0
+    },
+    "enr_idea": 144.0,
+    "teacher_fte": 57.6,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.7,
+    "social_workers_fte": 0.8,
+    "support_fte": 3.5,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 13.0,
+    "gt_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 2.0,
+     "White": 7.0,
+     "Asian": 1.0,
+     "Two or more races": 1.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2021_22": {
+    "enr": 469.0,
+    "enr_by": {
+     "Black or African American": 164.0,
+     "Hispanic or Latino": 199.0,
+     "White": 48.0,
+     "Asian": 16.0,
+     "Two or more races": 39.0
+    },
+    "enr_idea": 166.0,
+    "oos": 0.0,
+    "oos_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 0.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 63.1,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.7,
+    "social_workers_fte": 0.8,
+    "support_fte": 3.5,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 12.0,
+    "gt_by": {
+     "Black or African American": 3.0,
+     "Hispanic or Latino": 2.0,
+     "White": 5.0,
+     "Asian": 0.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2023_24": {
+    "enr": 469.0,
+    "enr_by": {
+     "Black or African American": 166.0,
+     "Hispanic or Latino": 201.0,
+     "White": 41.0,
+     "Asian": 14.0,
+     "Two or more races": 46.0
+    },
+    "enr_idea": 186.0,
+    "oos": 16.0,
+    "oos_by": {
+     "Black or African American": 7.0,
+     "Hispanic or Latino": 7.0,
+     "White": 2.0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "oos_idea": 10.0,
+    "iss": 0,
+    "iss_by": {
+     "Black or African American": 0,
+     "Hispanic or Latino": 0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "iss_idea": 0,
+    "days_missed_oos": 22.0,
+    "referrals": 1.0,
+    "arrests": 0,
+    "expulsions": 0,
+    "teacher_fte": 51.4,
+    "teacher_absent_fte": 12.0,
+    "teacher_new_fte": 3.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.8,
+    "social_workers_fte": 0.8,
+    "support_fte": 3.6,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 5.0,
+    "gt_by": {
+     "Black or African American": 0,
+     "Hispanic or Latino": 0,
+     "White": 4.0,
+     "Asian": 1.0,
+     "Two or more races": 0
+    },
+    "gt_idea": 0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "160": {
+   "2015_16": {
+    "enr": 548.0,
+    "enr_by": {
+     "Black or African American": 181.0,
+     "Hispanic or Latino": 130.0,
+     "White": 166.0,
+     "Asian": 40.0,
+     "Two or more races": 31.0
+    },
+    "enr_idea": 107.0,
+    "oos": 17.0,
+    "oos_by": {
+     "Black or African American": 15.0,
+     "Hispanic or Latino": 0.0,
+     "White": 2.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 8.0,
+    "iss": 4.0,
+    "iss_by": {
+     "Black or African American": 4.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 2.0,
+    "days_missed_oos": 13.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 52.75,
+    "teacher_absent_fte": 39.0,
+    "teacher_new_fte": 7.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 1.0,
+    "support_fte": 3.0,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": null,
+    "gt": 19.0,
+    "gt_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 2.0,
+     "White": 7.0,
+     "Asian": 4.0,
+     "Two or more races": 4.0
+    },
+    "gt_idea": 2.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2017_18": {
+    "enr": 533.0,
+    "enr_by": {
+     "Black or African American": 171.0,
+     "Hispanic or Latino": 126.0,
+     "White": 150.0,
+     "Asian": 46.0,
+     "Two or more races": 36.0
+    },
+    "enr_idea": 82.0,
+    "oos": 1.0,
+    "oos_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 1.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 3.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 50.8,
+    "teacher_absent_fte": 34.0,
+    "teacher_new_fte": 2.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.2,
+    "support_fte": 2.2,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 11.0,
+    "gt_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 1.0,
+     "White": 6.0,
+     "Asian": 0.0,
+     "Two or more races": 3.0
+    },
+    "gt_idea": 1.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2020_21": {
+    "enr": 469.0,
+    "enr_by": {
+     "Black or African American": 166.0,
+     "Hispanic or Latino": 130.0,
+     "White": 101.0,
+     "Asian": 31.0,
+     "Two or more races": 38.0
+    },
+    "enr_idea": 95.0,
+    "teacher_fte": 51.3,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.2,
+    "support_fte": 2.2,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 18.0,
+    "gt_by": {
+     "Black or African American": 5.0,
+     "Hispanic or Latino": 3.0,
+     "White": 6.0,
+     "Asian": 2.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2021_22": {
+    "enr": 451.0,
+    "enr_by": {
+     "Black or African American": 152.0,
+     "Hispanic or Latino": 127.0,
+     "White": 105.0,
+     "Asian": 29.0,
+     "Two or more races": 35.0
+    },
+    "enr_idea": 80.0,
+    "oos": 0.0,
+    "oos_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 0.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 51.4,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.2,
+    "support_fte": 2.2,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 12.0,
+    "gt_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 3.0,
+     "White": 5.0,
+     "Asian": 1.0,
+     "Two or more races": 1.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2023_24": {
+    "enr": 426.0,
+    "enr_by": {
+     "Black or African American": 135.0,
+     "Hispanic or Latino": 123.0,
+     "White": 102.0,
+     "Asian": 26.0,
+     "Two or more races": 38.0
+    },
+    "enr_idea": 78.0,
+    "oos": 5.0,
+    "oos_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 1.0,
+     "White": 2.0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "oos_idea": 1.0,
+    "iss": 0,
+    "iss_by": {
+     "Black or African American": 0,
+     "Hispanic or Latino": 0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "iss_idea": 0,
+    "days_missed_oos": 17.0,
+    "referrals": 0,
+    "arrests": 0,
+    "expulsions": 0,
+    "teacher_fte": 44.8,
+    "teacher_absent_fte": 10.0,
+    "teacher_new_fte": 2.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.8,
+    "social_workers_fte": 0.2,
+    "support_fte": 2.0,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 18.0,
+    "gt_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 4.0,
+     "White": 7.0,
+     "Asian": 4.0,
+     "Two or more races": 1.0
+    },
+    "gt_idea": 0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "170": {
+   "2015_16": {
+    "enr": 391.0,
+    "enr_by": {
+     "Black or African American": 115.0,
+     "Hispanic or Latino": 70.0,
+     "White": 136.0,
+     "Asian": 34.0,
+     "Two or more races": 34.0
+    },
+    "enr_idea": 38.0,
+    "oos": 10.0,
+    "oos_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 0.0,
+     "White": 4.0,
+     "Asian": 0.0,
+     "Two or more races": 4.0
+    },
+    "oos_idea": 2.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 9.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 31.9,
+    "teacher_absent_fte": 24.0,
+    "teacher_new_fte": 2.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.4,
+    "social_workers_fte": 0.4,
+    "support_fte": 1.8,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": null,
+    "gt": 30.0,
+    "gt_by": {
+     "Black or African American": 4.0,
+     "Hispanic or Latino": 2.0,
+     "White": 10.0,
+     "Asian": 7.0,
+     "Two or more races": 7.0
+    },
+    "gt_idea": 2.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2017_18": {
+    "enr": 379.0,
+    "enr_by": {
+     "Black or African American": 121.0,
+     "Hispanic or Latino": 70.0,
+     "White": 121.0,
+     "Asian": 24.0,
+     "Two or more races": 43.0
+    },
+    "enr_idea": 44.0,
+    "oos": 7.0,
+    "oos_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 2.0,
+     "White": 1.0,
+     "Asian": 0.0,
+     "Two or more races": 2.0
+    },
+    "oos_idea": 4.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 11.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 33.0,
+    "teacher_absent_fte": 18.0,
+    "teacher_new_fte": 6.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.8,
+    "social_workers_fte": 0.2,
+    "support_fte": 2.0,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 6.0,
+    "gt_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 1.0,
+     "White": 1.0,
+     "Asian": 2.0,
+     "Two or more races": 1.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2020_21": {
+    "enr": 394.0,
+    "enr_by": {
+     "Black or African American": 133.0,
+     "Hispanic or Latino": 64.0,
+     "White": 109.0,
+     "Asian": 34.0,
+     "Two or more races": 52.0
+    },
+    "enr_idea": 42.0,
+    "teacher_fte": 33.3,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.1,
+    "support_fte": 2.1,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 22.0,
+    "gt_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 4.0,
+     "White": 12.0,
+     "Asian": 3.0,
+     "Two or more races": 2.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2021_22": {
+    "enr": 398.0,
+    "enr_by": {
+     "Black or African American": 133.0,
+     "Hispanic or Latino": 69.0,
+     "White": 110.0,
+     "Asian": 32.0,
+     "Two or more races": 53.0
+    },
+    "enr_idea": 45.0,
+    "oos": 0.0,
+    "oos_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 0.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 37.9,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.8,
+    "social_workers_fte": 0.3,
+    "support_fte": 2.1,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 12.0,
+    "gt_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 2.0,
+     "White": 6.0,
+     "Asian": 3.0,
+     "Two or more races": 1.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2023_24": {
+    "enr": 424.0,
+    "enr_by": {
+     "Black or African American": 120.0,
+     "Hispanic or Latino": 80.0,
+     "White": 130.0,
+     "Asian": 31.0,
+     "Two or more races": 62.0
+    },
+    "enr_idea": 50.0,
+    "oos": 1.0,
+    "oos_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "oos_idea": 0,
+    "iss": 0,
+    "iss_by": {
+     "Black or African American": 0,
+     "Hispanic or Latino": 0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "iss_idea": 0,
+    "days_missed_oos": 13.0,
+    "referrals": 0,
+    "arrests": 0,
+    "expulsions": 0,
+    "teacher_fte": 34.3,
+    "teacher_absent_fte": 5.0,
+    "teacher_new_fte": 7.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 1.0,
+    "social_workers_fte": 0.3,
+    "support_fte": 2.3,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 24.0,
+    "gt_by": {
+     "Black or African American": 7.0,
+     "Hispanic or Latino": 0,
+     "White": 11.0,
+     "Asian": 3.0,
+     "Two or more races": 3.0
+    },
+    "gt_idea": 0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "180": {
+   "2015_16": {
+    "enr": 435.0,
+    "enr_by": {
+     "Black or African American": 178.0,
+     "Hispanic or Latino": 223.0,
+     "White": 10.0,
+     "Asian": 7.0,
+     "Two or more races": 13.0
+    },
+    "enr_idea": 32.0,
+    "oos": 6.0,
+    "oos_by": {
+     "Black or African American": 4.0,
+     "Hispanic or Latino": 2.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 9.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 41.0,
+    "teacher_absent_fte": 25.0,
+    "teacher_new_fte": 3.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.4,
+    "social_workers_fte": 0.6,
+    "support_fte": 2.0,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": null,
+    "gt": 2.0,
+    "gt_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2017_18": {
+    "enr": 411.0,
+    "enr_by": {
+     "Black or African American": 151.0,
+     "Hispanic or Latino": 232.0,
+     "White": 10.0,
+     "Asian": 3.0,
+     "Two or more races": 14.0
+    },
+    "enr_idea": 38.0,
+    "oos": 10.0,
+    "oos_by": {
+     "Black or African American": 5.0,
+     "Hispanic or Latino": 5.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 1.0,
+    "iss": 1.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 1.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 1.0,
+    "days_missed_oos": 22.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 44.7,
+    "teacher_absent_fte": 31.0,
+    "teacher_new_fte": 1.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.4,
+    "social_workers_fte": 0.6,
+    "support_fte": 2.0,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 1.0,
+    "gt_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2020_21": {
+    "enr": 400.0,
+    "enr_by": {
+     "Black or African American": 116.0,
+     "Hispanic or Latino": 242.0,
+     "White": 10.0,
+     "Asian": 11.0,
+     "Two or more races": 18.0
+    },
+    "enr_idea": 50.0,
+    "teacher_fte": 41.7,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.0,
+    "social_workers_fte": 0.6,
+    "support_fte": 1.6,
+    "nurses_fte": 1.0,
+    "security_fte": 0.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 3.0,
+    "gt_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 0.0,
+     "White": 1.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2021_22": {
+    "enr": 395.0,
+    "enr_by": {
+     "Black or African American": 115.0,
+     "Hispanic or Latino": 244.0,
+     "White": 12.0,
+     "Asian": 7.0,
+     "Two or more races": 14.0
+    },
+    "enr_idea": 35.0,
+    "oos": 0.0,
+    "oos_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "oos_idea": 0.0,
+    "iss": 0.0,
+    "iss_by": {
+     "Black or African American": 0.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "iss_idea": 0.0,
+    "days_missed_oos": 0.0,
+    "referrals": 0.0,
+    "arrests": 0.0,
+    "expulsions": 0.0,
+    "teacher_fte": 48.9,
+    "teacher_absent_fte": null,
+    "teacher_new_fte": null,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.5,
+    "social_workers_fte": 0.9,
+    "support_fte": 2.4,
+    "nurses_fte": 1.0,
+    "security_fte": 0.5,
+    "law_enforcement_fte": 0.0,
+    "gt": 1.0,
+    "gt_by": {
+     "Black or African American": 1.0,
+     "Hispanic or Latino": 0.0,
+     "White": 0.0,
+     "Asian": 0.0,
+     "Two or more races": 0.0
+    },
+    "gt_idea": 0.0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   },
+   "2023_24": {
+    "enr": 393.0,
+    "enr_by": {
+     "Black or African American": 106.0,
+     "Hispanic or Latino": 259.0,
+     "White": 7.0,
+     "Asian": 5.0,
+     "Two or more races": 15.0
+    },
+    "enr_idea": 41.0,
+    "oos": 7.0,
+    "oos_by": {
+     "Black or African American": 5.0,
+     "Hispanic or Latino": 1.0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 1.0
+    },
+    "oos_idea": 3.0,
+    "iss": 7.0,
+    "iss_by": {
+     "Black or African American": 6.0,
+     "Hispanic or Latino": 1.0,
+     "White": 0,
+     "Asian": 0,
+     "Two or more races": 0
+    },
+    "iss_idea": 3.0,
+    "days_missed_oos": 11.0,
+    "referrals": 0,
+    "arrests": 0,
+    "expulsions": 0,
+    "teacher_fte": 43.6,
+    "teacher_absent_fte": 20.0,
+    "teacher_new_fte": 2.0,
+    "counselors_fte": 1.0,
+    "psychologists_fte": 0.7,
+    "social_workers_fte": 1.6,
+    "support_fte": 3.3,
+    "nurses_fte": 1.0,
+    "security_fte": 1.0,
+    "law_enforcement_fte": 0.0,
+    "gt": 10.0,
+    "gt_by": {
+     "Black or African American": 2.0,
+     "Hispanic or Latino": 3.0,
+     "White": 1.0,
+     "Asian": 1.0,
+     "Two or more races": 3.0
+    },
+    "gt_idea": 0,
+    "ap": null,
+    "grades_6_8": [
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ }
+}
